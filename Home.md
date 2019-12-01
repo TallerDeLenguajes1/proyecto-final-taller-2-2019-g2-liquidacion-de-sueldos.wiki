@@ -1,2 +1,1 @@
-# 
-Grupo G2 Liquidacion de Sueldos - wiki
+# Grupo G2 Liquidacion de Sueldos - wiki
