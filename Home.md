@@ -15,3 +15,8 @@ Clases:
 * **ReciboSueldo:** En esta clase se guarda la información de las persona a la que pertenece dicho recibo, sueldo bruto, sueldo neto, mes y año en el que fué emitido.
 * **TipoConcepto:** Se guarda información básica sobre el concepto del recibo
 * **Conepto:** Guarda la relación entre un determinado reciboSueldo y los conceptos que éste tiene.
+## Software Utilizado:
+* Visual Studio Community 2019
+* Microsoft .NET framework 4.8
+* MySqlConnector 0.61
+* NLog 4.6.8
