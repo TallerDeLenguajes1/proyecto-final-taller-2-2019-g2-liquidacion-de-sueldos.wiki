@@ -30,11 +30,14 @@ También se implementó opciones para exportar la información del sistema en ar
 
 ## Software Utilizado:
 * Visual Studio Community 2019
-* Microsoft .NET framework 4.8
-* MySqlConnector 0.61
-* NLog 4.6.8
+* Microsoft .NET framework v4.8
+* MySqlConnector v0.61
+* NLog v4.6.8
+* EPPlus v4.5
+* Syncfusion.Compression.Net v17.3
 ## Links a recursos utilizados
 * [Documentación de NLog](https://github.com/nlog/nlog/wiki)
+* [Documentación EPplus](https://github.com/JanKallman/EPPlus)
 * [Documentació de MySqlConnector](https://dev.mysql.com/doc/connector-odbc/en/connector-odbc-examples-programming-vb-ado.html)
 * [Documentación WPF de Microsoft](https://docs.microsoft.com/en-us/dotnet/framework/wpf/getting-started/)
 * [Tutorial para exportar a CSV](https://www.youtube.com/watch?v=gAngJNO6qeY)
