@@ -23,7 +23,8 @@ Para la implementación de este proyecto nos basamos en el modelo **Modelo Vista
 * **AccesoDatos:** El cual se encarga de las conexiones y consultas con la base dde datos.
 * **Entidades:** En el cual se definen las clases y la lógica del sistema.
 * **ParteVisual:** En el cual conforma el _frontend_ del sistema y además tiene la responsabilidad de realizar todos los controles y validaciones de datos iniciales.
-Para el manejo de errores se utilizaron bloques _try-catch_ y la librería externa [NLog](https://nlog-project.org/) en todos los lugares donde se consideró necesario.
+
+> Para el manejo de errores se utilizaron bloques _try-catch_ y la librería externa [NLog](https://nlog-project.org/) en todos los lugares donde se consideró necesario.
 Se realizan controles y validación de datos en todos las ventanas en las cuales se requiere.
 También se implementó opciones para exportar la información del sistema en archivos CSV y excel.
 
