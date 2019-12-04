@@ -23,3 +23,8 @@ En base al diagrama entidad – relación se identificaron las entidades y relac
 * Microsoft .NET framework 4.8
 * MySqlConnector 0.61
 * NLog 4.6.8
+## Links a recursos utilizados
+* [Documentación de NLog](https://github.com/nlog/nlog/wiki)
+* [Documentació de MySqlConnector](https://dev.mysql.com/doc/connector-odbc/en/connector-odbc-examples-programming-vb-ado.html)
+* [Documentación WPF de Microsoft](https://docs.microsoft.com/en-us/dotnet/framework/wpf/getting-started/)
+* [Tutorial para exportar a CSV](https://www.youtube.com/watch?v=gAngJNO6qeY)
