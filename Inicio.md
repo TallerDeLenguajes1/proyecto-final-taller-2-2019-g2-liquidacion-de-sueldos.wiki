@@ -2,7 +2,7 @@
 Documentación del sistema de liquidación de sueldos.
 ### [Usos de la Aplicación](https://github.com/TallerDeLenguajes1/proyecto-final-taller-2-2019-g2-liquidacion-de-sueldos/wiki/Usos-de-la-aplicaci%C3%B3n)
 ## Requisitos del Proyecto
-Se quiere llevar el registro de los recibos de sueldos de los empleados que trabajan en una municipalidad. Para ello el sistema debe tener almacenar información sobre la persona a la que pertenece el recibo de sueldo y el cargo de dicha persona. Además por cada recibo de sueldo es necesario tener un detalle con todos los conceptos.
+Se quiere llevar el registro de los recibos de sueldos de los empleados que trabajan en una municipalidad. Para ello el sistema debe poder almacenar información sobre la persona a la que pertenece el recibo de sueldo y el cargo de dicha persona. Además por cada recibo de sueldo es necesario tener un detalle con todos los conceptos.
 El sistema debe poder generar un archivo CSV y excel con la información del sistema.
 ## Diagrama Entidad - Relación
 Para la realización de este proyecto se utilizó una base de datos existente.
@@ -34,7 +34,7 @@ También se implementó opciones para exportar la información del sistema en ar
 * MySqlConnector v0.61
 * NLog v4.6.8
 * EPPlus v4.5
-* Syncfusion.Compression.Net v17.3
+* Syncfusion.XlslO.Net v17.3
 ## Links a recursos utilizados
 * [Documentación de NLog](https://github.com/nlog/nlog/wiki)
 * [Documentación EPplus](https://github.com/JanKallman/EPPlus)
