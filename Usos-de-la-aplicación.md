@@ -11,8 +11,8 @@
 ![](https://github.com/TallerDeLenguajes1/proyecto-final-taller-2-2019-g2-liquidacion-de-sueldos/blob/development/img/cargo1.png)
 ![](https://github.com/TallerDeLenguajes1/proyecto-final-taller-2-2019-g2-liquidacion-de-sueldos/blob/development/img/cargo2.png)
 * **Recibos de Sueldo:** Abre una nueva ventana en la cuál se puede realizar: Alta, Baja y Modificación de las de los recibos de sueldos en el sistema.
-![](https://github.com/TallerDeLenguajes1/proyecto-final-taller-2-2019-g2-liquidacion-de-sueldos/blob/development/img/rs1.png)
-![](https://github.com/TallerDeLenguajes1/proyecto-final-taller-2-2019-g2-liquidacion-de-sueldos/blob/development/img/rs2.png)
+![](https://github.com/TallerDeLenguajes1/proyecto-final-taller-2-2019-g2-liquidacion-de-sueldos/blob/development/img/rec-1.png)
+![](https://github.com/TallerDeLenguajes1/proyecto-final-taller-2-2019-g2-liquidacion-de-sueldos/blob/development/img/rec-1.png)
 ![](https://github.com/TallerDeLenguajes1/proyecto-final-taller-2-2019-g2-liquidacion-de-sueldos/blob/development/img/rs3.png)
 #### **Con estas opciones el sistema generará un reporte .excel o .csv respectivamente como:**
 ![](https://github.com/TallerDeLenguajes1/proyecto-final-taller-2-2019-g2-liquidacion-de-sueldos/blob/development/img/reporte1.png)
